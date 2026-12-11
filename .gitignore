@@ -1,0 +1,22 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter & Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Arsip unduhan Colab & file sementara
+*.zip
+*.tmp
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
