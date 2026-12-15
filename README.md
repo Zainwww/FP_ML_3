@@ -59,13 +59,15 @@ flowchart TD
 FP_ML_3/
 ├── FP_Energi_14Model_PerbandinganFE.ipynb   # Notebook utama
 ├── energydata_complete.csv                  # Dataset UCI Appliances Energy Prediction
-├── ProposalAwal_Kelompok3.pptx              # Slide presentasi Kelompok 3
 ├── requirements.txt                         # Daftar dependensi Python
 ├── README.md                                # Dokumentasi proyek
 ├── .gitignore                               # Aturan pengecualian file sementara
-├── .gitattributes                           # Pengaturan normalisasi line ending Git
-├── figures/                                 # Folder penyimpanan grafik output
-└── results/                                 # Folder penyimpanan file CSV hasil evaluasi
+├── .gitattributes                           # Pengaturan normalisasi line ending & biner Git
+├── presentasi/                              # Folder slide presentasi Kelompok 3
+│   ├── Presentasi FP Machine Learning.pdf   # Slide presentasi final (21 halaman)
+│   └── ProposalAwal_Kelompok3.pptx          # Slide proposal awal
+├── DataCSV/                                 # Folder 7 file CSV hasil evaluasi, Optuna, & SHAP
+└── figures/                                 # Folder 17 grafik output (14m_*.png)
 ```
 
 ---
@@ -241,13 +243,13 @@ Saat notebook dijalankan penuh, file keluaran berikut akan dihasilkan:
 
 | File | Keterangan |
 |---|---|
-| `hasil_evaluasi_14model_tanpa_FE.csv` | Metrik evaluasi test set untuk 14 model pada Skenario 1 (tanpa FE) |
-| `hasil_evaluasi_14model_dengan_FE.csv` | Metrik evaluasi test set untuk 14 model pada Skenario 2 (dengan FE) |
-| `perbandingan_14model_FE_vs_NoFE.csv` | Perbandingan berdampingan serta persentase reduksi RMSE dari feature engineering |
-| `optuna_ringkasan_default_vs_best.csv` | Ringkasan CV RMSE Default (Trial 0) vs Best Optuna vs Worst Trial beserta parameter terbaik semua model |
-| `optuna_trials_tanpa_FE.csv` | Log lengkap seluruh trial Optuna pada Skenario 1 (tanpa FE) |
-| `optuna_trials_dengan_FE.csv` | Log lengkap seluruh trial Optuna pada Skenario 2 (dengan FE) |
-| `hasil_shap_importance.csv` | Rata-rata absolut, rata-rata bertanda, dan simpangan baku nilai SHAP per fitur (skala `log1p`) |
+| `DataCSV/hasil_evaluasi_14model_tanpa_FE.csv` | Metrik evaluasi test set untuk 14 model pada Skenario 1 (tanpa FE) |
+| `DataCSV/hasil_evaluasi_14model_dengan_FE.csv` | Metrik evaluasi test set untuk 14 model pada Skenario 2 (dengan FE) |
+| `DataCSV/perbandingan_14model_FE_vs_NoFE.csv` | Perbandingan berdampingan serta persentase reduksi RMSE dari feature engineering |
+| `DataCSV/optuna_ringkasan_default_vs_best.csv` | Ringkasan CV RMSE Default (Trial 0) vs Best Optuna vs Worst Trial beserta parameter terbaik semua model |
+| `DataCSV/optuna_trials_tanpa_FE.csv` | Log lengkap seluruh trial Optuna pada Skenario 1 (tanpa FE) |
+| `DataCSV/optuna_trials_dengan_FE.csv` | Log lengkap seluruh trial Optuna pada Skenario 2 (dengan FE) |
+| `DataCSV/hasil_shap_importance.csv` | Rata-rata absolut, rata-rata bertanda, dan simpangan baku nilai SHAP per fitur (skala `log1p`) |
 | `figures/14m_*.png` | Seluruh visualisasi EDA, uji ablasi, konvergensi dan sensitivitas Optuna, benchmark model, diagnostik residual, dan SHAP |
 | `hasil_FP_14model_Colab.zip` | Arsip unduhan Google Colab yang membungkus seluruh CSV dan grafik di atas |
 
